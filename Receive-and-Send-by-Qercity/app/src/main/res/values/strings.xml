@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">Receive &amp; Send</string>
+    <string name="app_full_name">Receive &amp; Send by Qercity</string>
+    <string name="app_version_label">Version 1</string>
+    <string name="donate_url">https://www.paypal.com/donate/?hosted_button_id=DD3TQ9JF6B7EC</string>
+    <string name="security_warning">Not encrypted. Use only on a trusted network.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_send">Send</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home screen -->
+    <string name="home_subtitle">Local Wi-Fi &amp; hotspot transfer</string>
+    <string name="action_start_receiving">Start server</string>
+    <string name="action_stop_receiving">Stop server</string>
+    <string name="status_listening">Ready</string>
+    <string name="status_transferring">Transferring…</string>
+    <string name="status_stopped">Off</string>
+    <string name="label_browser_address">Browser address</string>
+    <string name="label_backup_ip">Backup IP address</string>
+    <string name="label_scan_qr">Scan with another phone</string>
+    <string name="label_pin">Browser PIN</string>
+    <string name="action_copy_url">Copy address</string>
+    <string name="action_share_url">Share address</string>
+    <string name="action_new_pin">New PIN</string>
+    <string name="pin_hint">Enter this 6-digit PIN once per browser. It stays trusted until removed in Settings.</string>
+    <string name="pin_locked_message">PIN locked after 5 wrong tries. Wait %1$s or tap New PIN to reset.</string>
+    <string name="no_wifi_warning">Connect to Wi-Fi or turn on a mobile hotspot so other devices can reach this phone.</string>
+    <string name="mdns_active_hint">Works as receive.local on most laptops and phones. Use the backup IP if your router blocks local names.</string>
+    <string name="section_current_transfers">Current transfers</string>
+    <string name="no_active_transfers">No transfers right now. Open the address in a browser to send files.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_clear_done">Clear finished</string>
+    <string name="address_copied">Address copied</string>
+    <string name="pin_regenerated">New PIN ready</string>
+
+    <!-- Batch approval -->
+    <string name="approval_title">Accept incoming files?</string>
+    <string name="approval_body">%1$s wants to send %2$d file(s) (%3$s).</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_decline">Decline</string>
+
+    <!-- Files screen -->
+    <string name="files_empty_title">No received files yet</string>
+    <string name="files_empty_body">Files sent from a computer or phone browser will appear here.</string>
+    <string name="action_open">Open</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="delete_confirm_title">Delete file?</string>
+    <string name="delete_confirm_body">Remove \"%1$s\" from this phone and from your received list?</string>
+    <string name="error_no_app_open">No app on this phone can open that file type.</string>
+    <string name="error_file_missing">That file was moved or deleted outside the app.</string>
+    <string name="file_deleted">File removed</string>
+
+    <!-- Settings screen -->
+    <string name="action_donate">Donate</string>
+    <string name="section_storage">Save folder</string>
+    <string name="default_folder_label">Downloads / Wireless Receive</string>
+    <string name="action_choose_folder">Choose folder</string>
+    <string name="action_use_default_folder">Use default</string>
+    <string name="folder_reset_done">Saving to Downloads / Wireless Receive</string>
+    <string name="section_security">Security</string>
+    <string name="ask_before_accepting">Ask before accepting</string>
+    <string name="ask_before_accepting_desc">Prompt once per upload batch before files start saving.</string>
+    <string name="section_trusted_browsers">Trusted browsers</string>
+    <string name="trusted_empty">No browsers trusted yet. Enter the PIN on a browser to add it.</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_remove_all">Remove all</string>
+    <string name="browser_removed">Browser access removed</string>
+    <string name="all_browsers_removed">All trusted browsers removed</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="theme_mode_label">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <string name="accent_color_label">Accent color</string>
+    <string name="accent_presets_label">Presets</string>
+    <string name="color_wheel_hint">Swipe to scroll • Tap to pick • Hold and drag to fine-tune</string>
+    <string name="section_about">About</string>
+    <string name="about_offline_note">Works 100% offline over your local Wi-Fi or hotspot. No accounts, cloud storage, ads, or analytics.</string>
+    <string name="donate_error">Could not open the donation link. Visit paypal.com/donate/?hosted_button_id=DD3TQ9JF6B7EC</string>
+
+    <!-- Send screen -->
+    <string name="send_subtitle">Share phone files with browsers</string>
+    <string name="action_add_files">Add files</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="send_empty_title">No files added to send yet</string>
+    <string name="send_empty_body">Pick any files from this phone so trusted browsers can download them.</string>
+    <string name="send_server_off_hint">Start the server on Home so browsers can download these files.</string>
+    <string name="send_server_on_hint">Trusted browsers can download these under \"Download from phone\".</string>
+    <string name="send_list_cleared">Cleared outgoing files</string>
+    <string name="send_file_removed">Removed from outgoing list</string>
+    <string name="send_files_added">Added %1$d file(s) to send</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Receive &amp; Send status</string>
+    <string name="notif_channel_desc">Silent status and file transfer progress while the local server is active.</string>
+    <string name="notif_title_ready">Receive &amp; Send is ready</string>
+    <string name="notif_title_transfer">Receiving %1$s</string>
+    <string name="notif_title_sending">Sending %1$s</string>
+    <string name="notif_title_approval">Incoming upload request</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_denied">Storage permission is needed on older Android versions to save to Downloads. You can also pick a custom folder in Settings.</string>
+    <string name="permission_notif_hint">Notifications are turned off, so progress will only show inside the app.</string>
+</resources>
